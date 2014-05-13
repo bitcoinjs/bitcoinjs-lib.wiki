@@ -20,8 +20,12 @@ An object representing additional options for instantiating the wallet.
 
 ### Functions
 
+*Coming soon*
+
 
 ### Examples
+
+*Coming soon*
 
 
 ## Bitcoin.HDWallet(seed, networkString)
@@ -40,8 +44,12 @@ The network the key will be generating addresses for. Must be a reference to a k
 
 ### Functions
 
+*Coming soon*
+
 
 ### Examples
+
+*Coming soon*
 
 
 ## Bitcoin.networks
