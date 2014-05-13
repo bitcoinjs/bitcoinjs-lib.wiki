@@ -6,7 +6,7 @@ This documentation assumes you have imported bitcoinjs-lib under the name Bitcoi
 
     var Bitcoin = require('bitcoinjs-lib');
 
-## Bitcoin.Wallet([seed, [options]])*
+## Bitcoin.Wallet([seed, [options]])
 
 A hierarchical-deterministic Bitcoin wallet.
 
@@ -22,7 +22,7 @@ An object representing additional options for instantiating the wallet.
 ### Examples
 
 
-## Bitcoin.HDWallet
+## Bitcoin.HDWallet(seed, networkString)
 
 A parent hierarchical-deterministic wallet key capable of generating new child keys, which can then generate addresses.
 
