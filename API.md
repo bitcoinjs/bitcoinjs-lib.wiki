@@ -10,9 +10,11 @@ This documentation assumes you have imported bitcoinjs-lib under the name Bitcoi
 
 A hierarchical-deterministic Bitcoin wallet.
 
-`seed` *(optional)* - The seed to use for creating the wallet. If omitted, a random one is generated instead.
+`seed` *(optional)*  
+The seed to use for creating the wallet. If omitted, a random one is generated instead.
 
-`options` *(optional)* - An object representing additional options for instantiating the wallet.
+`options` *(optional)*  
+An object representing additional options for instantiating the wallet.
 
 ### Functions
 
@@ -26,9 +28,11 @@ A parent hierarchical-deterministic wallet key capable of generating new child k
 
 This piece may be renamed in the near future, so referring to it in your code directly is discouraged.
 
-`seed` - The seed to use for creating the key.
+`seed`  
+The seed to use for creating the key.
 
-`networkString` - The network the key will be generating addresses for. Must be a reference to a key on the `Bitcoin.Networks` object.
+`networkString`  
+The network the key will be generating addresses for. Must be a reference to a key on the `Bitcoin.Networks` object.
 
 ### Functions
 
